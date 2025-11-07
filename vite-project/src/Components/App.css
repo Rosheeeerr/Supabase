@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme {
+  --color-mint-500:#24B47E;
+  --color-bl:#1374EF;
+   --color-bl-two:rgba(49, 130, 206, 0.5);;
+}
